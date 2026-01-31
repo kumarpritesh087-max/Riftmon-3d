@@ -1,0 +1,1 @@
+Monster Rift 3D is a Unity-based 3D open-world monster RPG prototype built using C#. It features third-person exploration, AI-driven roaming enemies, turn-based battle and capture systems, boss encounters, and ScriptableObject-based monster data, designed with mobile deployment and scalable game architecture in mind.
